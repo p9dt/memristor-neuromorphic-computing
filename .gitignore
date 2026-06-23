@@ -1,0 +1,25 @@
+# Data (downloaded / generated)
+data/
+*.pt
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Generated analysis outputs (keep raw source data out of git unless intended)
+*.xlsx
+read_margin_*.csv
+read_margin_summary.txt
